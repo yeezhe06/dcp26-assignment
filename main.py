@@ -9,7 +9,6 @@ print("\n Daily RouTine Data")
 df.info()
 print(df)
 
-average_meals = df["meals_count"].mean()
 
 connection = sqlite3.connect("daily_routine.db")
 
